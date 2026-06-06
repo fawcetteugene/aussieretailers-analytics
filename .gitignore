@@ -1,0 +1,33 @@
+# MySQL Database Files
+*.log
+*.sql~
+*.bak
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Documentation Build
+docs/_build/
+site/
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Backup Files
+backup/
+*.backup
