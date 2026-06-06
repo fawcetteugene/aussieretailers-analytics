@@ -28,11 +28,14 @@ Whether you're analyzing quarterly sales performance, tracking customer satisfac
 ## Tech Stack
 
 - **Database Engine**: MySQL 8.0.30+
+- **Backend**: PHP 7.4+ with PDO MySQL
+- **Frontend**: HTML5, CSS3, Vanilla JavaScript
+- **Styling**: Modern CSS Grid, Flexbox, Gradients
 - **Character Set**: UTF8MB4 with AI collation
 - **Storage Engine**: InnoDB for ACID compliance
 - **Platform**: Cross-platform compatibility (Windows, macOS, Linux)
 - **Development Tools**: MySQL Workbench, phpMyAdmin compatible
-- **API Integration**: REST API ready with proper indexing
+- **Deployment**: Python HTTP Server, PHP Built-in Server, Apache/Nginx ready
 
 ## Installation & Setup
 
@@ -69,6 +72,27 @@ Whether you're analyzing quarterly sales performance, tracking customer satisfac
 ### Environment Configuration
 
 No additional environment variables required. The database is self-contained with all necessary sample data included.
+
+## Web Interface Deployment
+
+### Quick Start
+```bash
+# Start development server
+python3 -m http.server 8080 --directory web/
+# or with PHP
+php -S localhost:8080 -t web/
+```
+
+### Access Dashboard
+Open your browser to: http://localhost:8080
+
+The web interface provides:
+- **Interactive Dashboard** with real-time analytics
+- **Responsive Design** for mobile and desktop
+- **Data Visualization** for all database tables
+- **Professional UI/UX** with modern styling
+
+For detailed deployment instructions, see [DEPLOYMENT.md](DEPLOYMENT.md)
 
 ## Usage
 
@@ -115,9 +139,16 @@ The database supports complex analytical queries for:
 ```
 aussieretailers-analytics/
 ├── database_schema.sql          # Complete database schema with sample data
+├── web/                        # Web application frontend
+│   ├── index.html             # Main dashboard interface
+│   ├── css/style.css          # Modern responsive styling
+│   ├── js/app.js              # Interactive analytics logic
+│   └── api/index.php          # PHP backend API for MySQL
 ├── README.md                   # Project documentation
+├── DEPLOYMENT.md              # Web deployment guide
 ├── CHANGELOG.md               # Version history and updates
 ├── LICENSE                    # MIT license
+├── package.json               # Web app configuration
 └── .gitignore                # Git ignore rules
 ```
 
